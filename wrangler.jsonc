@@ -1,0 +1,8 @@
+{
+  "name": "teknoarcade-igdb",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": false }, // no log of what is asked
+  "kv_namespaces": [{ "binding": "CACHE","id": "b49945c35b274b93acafe955642c1e32" }] // made by the first deploy
+}
